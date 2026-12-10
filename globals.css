@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-paper text-ink antialiased}
+.prose-cc h2{@apply mt-10 mb-3 text-2xl font-extrabold tracking-tight}
+.prose-cc p{@apply mb-4 leading-relaxed max-w-[68ch]}
+.prose-cc ul{@apply mb-4 list-disc pl-6 max-w-[68ch]}
+:focus-visible{outline:3px solid #0E7C86;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
